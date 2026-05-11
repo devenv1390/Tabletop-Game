@@ -6,7 +6,13 @@ Kotlin Multiplatform starter project for a tabletop game app. The repository is 
 
 - `shared`: common Kotlin models and game-session logic, compiled for JVM and JavaScript.
 - `composeApp`: Compose Desktop application that consumes the shared module.
+- `docs`: AI Native development guidance, feature/story templates, design notes, testing strategy, and indexes for agents.
+- `.codex/skills`: project-level Codex skills for document maintenance, story planning, and BDD/TDD development.
 - `.github/workflows/build.yml`: CI build that runs the Gradle verification task.
+
+## AI Native Development Docs
+
+Start from `docs/INDEX.md` or `AGENTS.md` before changing requirements, stories, behavior specs, design docs, tests, or release notes. The docs define the workflow for Feature -> Story -> BDD/TDD implementation and the indexes agents must keep updated.
 
 ## Requirements
 
